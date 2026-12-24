@@ -1,0 +1,18 @@
+{
+  "template": {
+    "version": "template-v1.0.16",
+    "sha": "67864dc6ec8fd734255cbefeab29575185e99108"
+  },
+  "studio": "v0.1.50",
+  "bundle_id": {
+    "android": "win.cleverpanel.c4szga4h",
+    "ios": "win.cleverpanel.c4szga4h",
+    "macos": "win.cleverpanel.c4szga4h",
+    "macos_ex": "win.cleverpanel.c4szga4h.ex",
+    "windows": "win.cleverpanel.c4szga4h"
+  },
+  "crm": {
+    "base": "https://c4szga4h.clever-panel.win",
+    "id": "12c18ba1-77b4-49ac-8126-5843134129ec"
+  }
+}
